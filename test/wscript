@@ -17,7 +17,7 @@ def configure(cfg):
     cfg.load('gtest')
 
     cfg.check_boost(
-            lib='serialization system thread',
+            lib='serialization thread',
             uselib_store='BOOST4RANTTEST')
 
     # boost::multiprecision has been introduced in 1.53
